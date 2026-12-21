@@ -6,60 +6,6 @@
     "payload": {
       "agent_id": "ag_d62ab2766750b46f",
       "health": 0.8146235583532838,
-      "timestamp": 1797850924.3437562,
-      "capabilities": [
-        "code_analysis",
-        "task_execution",
-        "ci_automation",
-        "federation_bridge",
-        "autonomous_daemon"
-      ],
-      "repo": "kimeisele/steward",
-      "version": "0.17.0",
-      "fingerprint": "ba8429a39e537cb86305b4438d0293c04ff7f286fd7a403cf20a232ba2599c7e"
-    },
-    "priority": 1,
-    "correlation_id": "",
-    "timestamp": 1797850924.3437614,
-    "ttl_s": 900.0,
-    "payload_hash": "9ca1f5ef9b0a877425aa9b3b3948d3359f55999754bbc0d480528035d443528c",
-    "signature": "UZRYme8SFjcjlIXgsXcWgwRGgcX1S2mxpY67GyAC8cUDn7YCu2WMVlCjp81Rp5ZwtzeOtwDv8f5We3uFXsVOAQ==",
-    "id": "74de7453-5aa1-4c96-a728-5915e49386de"
-  },
-  {
-    "source": "ag_d62ab2766750b46f",
-    "target": "steward-protocol",
-    "operation": "heartbeat",
-    "payload": {
-      "agent_id": "ag_d62ab2766750b46f",
-      "health": 0.8146235583532838,
-      "timestamp": 1797850943.019428,
-      "capabilities": [
-        "code_analysis",
-        "task_execution",
-        "ci_automation",
-        "federation_bridge",
-        "autonomous_daemon"
-      ],
-      "repo": "kimeisele/steward",
-      "version": "0.17.0",
-      "fingerprint": "ba8429a39e537cb86305b4438d0293c04ff7f286fd7a403cf20a232ba2599c7e"
-    },
-    "priority": 1,
-    "correlation_id": "",
-    "timestamp": 1797850943.0194347,
-    "ttl_s": 900.0,
-    "payload_hash": "6a0e028222326b5b0607ab180eb6c15ecb6f291f4a5bc779bb385de53a77d6a8",
-    "signature": "tZvR8BMyo0Ov1RB4K8xrxxQuS1WLo8m3L+o0+t/G0SI/aG/HsOI+DLj9e0R/QxJpa09GLV/YFDB3d+vECezdCw==",
-    "id": "50e7a6b0-48a5-4109-baae-6b2c12dfd05f"
-  },
-  {
-    "source": "ag_d62ab2766750b46f",
-    "target": "steward-protocol",
-    "operation": "heartbeat",
-    "payload": {
-      "agent_id": "ag_d62ab2766750b46f",
-      "health": 0.8146235583532838,
       "timestamp": 1797850945.8439195,
       "capabilities": [
         "code_analysis",
@@ -3850,5 +3796,61 @@
     "payload_hash": "2db3edc676c20de6a3f46a77fa45cb50f28237e1080e7e412dab5c7bd6f5a2c5",
     "signature": "Kc9e41o50WLS6TTMpol+RLrHfTOtJbE6oUrnQwFVCkGfgtnVsfQyPfzcxXAJZbEnQ9JH5TMFcz7BRolmrlcaBA==",
     "id": "a097e1f9-039a-43cc-a34a-b36970b9b6c4"
+  },
+  {
+    "source": "ag_d62ab2766750b46f",
+    "target": "steward-protocol",
+    "operation": "heartbeat",
+    "payload": {
+      "agent_id": "ag_d62ab2766750b46f",
+      "health": 0.8145046084329601,
+      "timestamp": 1797868961.4111803,
+      "capabilities": [
+        "code_analysis",
+        "task_execution",
+        "ci_automation",
+        "federation_bridge",
+        "autonomous_daemon"
+      ],
+      "repo": "kimeisele/steward",
+      "version": "0.17.0",
+      "fingerprint": "ba8429a39e537cb86305b4438d0293c04ff7f286fd7a403cf20a232ba2599c7e"
+    },
+    "priority": 1,
+    "correlation_id": "",
+    "timestamp": 1797868961.4111865,
+    "ttl_s": 900.0,
+    "payload_hash": "c9f9ef4d238fd30fb18c6c5a56dfade3b1a393346bb02deb83da55d19a3f9826",
+    "signature": "UlGe3GPrT/eC3qSFOlRPZulaoV8RW640kndZegvKypedA0o9W9R9rgcxldQTY6Wd7WRKX7GtyEpEcUsoTKvyAA==",
+    "id": "c0010dec-6a66-49c7-98cf-633f5ddc3105"
+  },
+  {
+    "source": "ag_d62ab2766750b46f",
+    "target": "steward-protocol",
+    "operation": "diagnostic_report",
+    "payload": {
+      "target_peer": "steward-federation",
+      "diagnostic": {
+        "agent_id": "steward-federation",
+        "checks": [
+          "repo_accessible",
+          "ci_"
+        ],
+        "last_push": "2026-12-21T16:02:30Z",
+        "last_ci": {
+          "conclusion": "",
+          "name": "CI"
+        }
+      },
+      "steward_action": "suspect_investigation",
+      "trust": 0.8
+    },
+    "priority": 1,
+    "correlation_id": "",
+    "timestamp": 1797868962.4089093,
+    "ttl_s": 900.0,
+    "payload_hash": "1b204896d65861222d7056d4fa50489ab8790de3e257f82ff2717426b627910a",
+    "signature": "NiGd7kdIbUO7cvL4HqMDtyTTJEYbp3YOUJEIr0aCnbBzPR3BElhpvUYTeE4lYQ4VtpjWCwpqRkDiQsnidMICAw==",
+    "id": "74a3970a-d13b-4775-8644-127477b9595b"
   }
 ]
